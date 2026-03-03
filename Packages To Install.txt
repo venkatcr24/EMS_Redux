@@ -1,0 +1,7 @@
+backend:-
+----------------
+npm i bcrypt cors dotenv express joi jsonwebtoken mongoose multer nodemon
+
+frontend:-
+------------------
+npm i axios bootstrap react-router-dom react-toastify react-redux @reduxjs/toolkit
